@@ -45,8 +45,9 @@
         "prepare": "husky install"
     },
     "devDependencies": {
-        "@nordicsemiconductor/pc-nrfconnect-shared": "^226.0.0",
+        "@nordicsemiconductor/pc-nrfconnect-shared": "270.0.0",
         "@types/react-test-renderer": "18.0.0",
+        "electron": "32.1.2",
         "react-test-renderer": "^18.2.0"
     },
     "prettier": "@nordicsemiconductor/pc-nrfconnect-shared/config/prettier.config.js"
