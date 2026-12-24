@@ -6,11 +6,11 @@
 
 import React from 'react';
 import {
-    Device,
+    type Device,
     DeviceSelector,
     logger,
 } from '@nordicsemiconductor/pc-nrfconnect-shared';
-import { DeviceTraits } from '@nordicsemiconductor/pc-nrfconnect-shared/nrfutil/device';
+import { type DeviceTraits } from '@nordicsemiconductor/pc-nrfconnect-shared/nrfutil/device';
 
 /**
  * Configures which device types to show in the device selector.

@@ -48,5 +48,5 @@ render(
             { name: 'Hello', Main: Hello },
             { name: 'Goodbye', Main: Goodbye },
         ]}
-    />
+    />,
 );
